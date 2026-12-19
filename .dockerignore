@@ -1,0 +1,17 @@
+**
+!server.py
+!index.html
+!sw.js
+!site.webmanifest
+!favicon*.png
+!favicon.ico
+!favicon.svg
+!android-chrome-*.png
+!apple-touch-icon.png
+!css/
+!css/**
+!js/
+!js/**
+!assets/
+!assets/exercises/
+!assets/exercises/**

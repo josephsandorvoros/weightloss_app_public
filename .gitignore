@@ -1,0 +1,26 @@
+# Private runtime state and exports
+/data/
+/private/
+/backups/
+/exports/
+/logs/
+*.db
+*.db-*
+*.db.*
+*.sqlite*
+*.log
+*.csv
+*.json
+!/assets/exercises/credits.json
+*.html
+!/index.html
+*.zip
+*.tar*
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

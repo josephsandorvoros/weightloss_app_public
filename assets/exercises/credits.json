@@ -1,0 +1,2231 @@
+{
+  "assets/exercises/everkinetic-0042-tension.svg": {
+    "title": "Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0042-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "7fc941d9a166894bf81bedb4503789ad075a5e5c0cbd76ac0ca2e8bf71a799ab"
+  },
+  "assets/exercises/everkinetic-0042-relaxation.svg": {
+    "title": "Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0042-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "9c37cd8d8e767c0c9d66cc07ddf9aaae8edd2b8f6b75d1f7d4098f551fd9583e"
+  },
+  "assets/exercises/everkinetic-0043-tension.svg": {
+    "title": "Incline Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0043-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "94d31ff857f973893630cd5d8717dc5c8f2e0dc0deb08fe6d3d9dc9289a04239"
+  },
+  "assets/exercises/everkinetic-0043-relaxation.svg": {
+    "title": "Incline Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0043-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "e86b4a9f16ce320233b6d452dacb91f12f7e59d9264dd07dc27f8fc0ff5726b7"
+  },
+  "assets/exercises/everkinetic-0051-tension.svg": {
+    "title": "Decline Barbell Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0051-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "2c27f7b00a4f230d0b99af2e79b661af62fa7a748969bad190eabc24d9a13ccb"
+  },
+  "assets/exercises/everkinetic-0051-relaxation.svg": {
+    "title": "Decline Barbell Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0051-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b84f3cff6e9dbc26b07a64e2d5a7f060419873d1f238af55ad743083dd52b12b"
+  },
+  "assets/exercises/everkinetic-0077-tension.svg": {
+    "title": "Push Ups",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0077-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "5d0e5a05dbe1555be10ab58a6d77e37814d97739b9439266f98e94b9de0f108e"
+  },
+  "assets/exercises/everkinetic-0077-relaxation.svg": {
+    "title": "Push Ups",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0077-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "8a81b2e113fc169be433a4d15b09da89bd5dd2cf95e1646c4fdffa3aeed102bc"
+  },
+  "assets/exercises/everkinetic-0055-tension.svg": {
+    "title": "Bench Press Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0055-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "eb68634f6767487c9af8721b66c8d8fe3c14372cc72dbb9702465873ffe56825"
+  },
+  "assets/exercises/everkinetic-0055-relaxation.svg": {
+    "title": "Bench Press Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0055-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "edf79a08c165ce04070d823f96e23ec96950feb81cf2514c1f291ad3d54ef6bd"
+  },
+  "assets/exercises/everkinetic-0061-tension.svg": {
+    "title": "Dumbbell Incline Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0061-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "cd806556a1c9ba235683a93db43be072be2cd2ecd4bb47c85a0f13a67a5c2cee"
+  },
+  "assets/exercises/everkinetic-0061-relaxation.svg": {
+    "title": "Dumbbell Incline Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0061-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "8acd42e07c01c8c6c862953b35ff17e490882de2fec107e4ef8688a436042dc4"
+  },
+  "assets/exercises/everkinetic-0066-tension.svg": {
+    "title": "Machine Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0066-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "eee6f4dc1c67ce616db27a1426a6506f9255c514591f1698b78d9cfd5713ac4b"
+  },
+  "assets/exercises/everkinetic-0066-relaxation.svg": {
+    "title": "Machine Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0066-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "8d6a8479e6c3f208e60dea96a8d97015fc3d1699fe0d4628b73bd8d1d3020aac"
+  },
+  "assets/exercises/everkinetic-0048-tension.svg": {
+    "title": "Cable Crossover",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0048-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "cd47b8af7fd0992281857e662b3ee76eddd12df6755e6b85cbb7f8e6265e0356"
+  },
+  "assets/exercises/everkinetic-0048-relaxation.svg": {
+    "title": "Cable Crossover",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0048-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "9f39a59a6b8f562eb5a451fc116dc7281b6504d2f10f366d3059bbd0f8917fed"
+  },
+  "assets/exercises/workout-guide-pec-deck.svg": {
+    "title": "Pec Deck",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/pec-deck/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "aa8e19cb8afd7537b4e68515816d9ef389317a81d8c384a9398a76ecd3e35769"
+  },
+  "assets/exercises/everkinetic-0172-tension.svg": {
+    "title": "Tricep Dips using Body Weight",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0172-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "7b1493c5e843f60d74f8c06d3064117fe38c0e694cc6e35553f67ae1ab2c7c78"
+  },
+  "assets/exercises/everkinetic-0172-relaxation.svg": {
+    "title": "Tricep Dips using Body Weight",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0172-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "95c0a8dc591380949df87075068fd6808d23ba71695e8b649bf2436f9e340bd3"
+  },
+  "assets/exercises/everkinetic-0049-tension.svg": {
+    "title": "Close Grip Barbell Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0049-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "0153f8a9575ea31fbfaf695ec4bf0984c656f4fb70f58f9bb0f9377228356cb1"
+  },
+  "assets/exercises/everkinetic-0049-relaxation.svg": {
+    "title": "Close Grip Barbell Bench Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0049-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "627922e4375c155f18be86c4ab2b9f1c0a61bebb285ce4cebdbe7a9da3778513"
+  },
+  "assets/exercises/workout-guide-overhead-press.svg": {
+    "title": "Overhead Press",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/overhead-press/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "d41b80edca609e141436d8439750a86e996ca79e929cbcbac771f0cc64d9dbc0"
+  },
+  "assets/exercises/workout-guide-seated-dumbbell-press.svg": {
+    "title": "Dumbbell Seated Shoulder Press",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/seated-dumbbell-press/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "352201c1cc27ca0f32189e0ef7d07592b649dc5bbaabea82ff6a6b3809b82b5b"
+  },
+  "assets/exercises/workout-guide-arnold-press.svg": {
+    "title": "Arnold Press",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/arnold-press/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "93f76a90bc6f0672402f9819eda0abedd33386325a7134d47567add2afe342cb"
+  },
+  "assets/exercises/everkinetic-0018-tension.svg": {
+    "title": "Lateral Dumbbell Raises",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0018-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3d4f32d5e4c17acb6ef969a9ac67fed4103ff35ca5f9bae56dbf678ed61f731c"
+  },
+  "assets/exercises/everkinetic-0018-relaxation.svg": {
+    "title": "Lateral Dumbbell Raises",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0018-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "7b5ddff472f5a1cc7853e5fd25a6d44a592823464d1756f15e65ee59ee00053b"
+  },
+  "assets/exercises/workout-guide-cable-lateral-raise.svg": {
+    "title": "Cable Lateral Raise",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/cable-lateral-raise/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b6eb131f8e3bb5f0784583db7dfe3bc7826f1d6bd3469f7d66e3c83d0f152e8d"
+  },
+  "assets/exercises/everkinetic-0033-tension.svg": {
+    "title": "Front Dumbbell Raise",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0033-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "aca0932243b014435f3d0121052f1ca54d5b0fa14c73d6a7896f55eccb943f91"
+  },
+  "assets/exercises/everkinetic-0033-relaxation.svg": {
+    "title": "Front Dumbbell Raise",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0033-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "996899a82150fcf1cd42d5042116bbc1070962c55a4f4fa26a175297a6bdd498"
+  },
+  "assets/exercises/everkinetic-0014-tension.svg": {
+    "title": "Upright Barbell Rows",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0014-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "5eee3b2d3a1bbf4e0520026e0e54e6491c0455c410d76ecfac796f0393f8a04c"
+  },
+  "assets/exercises/everkinetic-0014-relaxation.svg": {
+    "title": "Upright Barbell Rows",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0014-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "7961b254a74c5c5cd9897961d31a61d385c520ba27178db459482eedfb9c54ba"
+  },
+  "assets/exercises/workout-guide-face-pull.svg": {
+    "title": "Face Pull",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/face-pull/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "4c41daf36a23561ad628a2f46eeb1367d6c21b03f3fa54ba22a5962e9353cc35"
+  },
+  "assets/exercises/workout-guide-rear-delt-fly.svg": {
+    "title": "Rear Delt Fly",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/rear-delt-fly/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b1142a1cbce0de1fb5a750facf4aff4775aec155e26d43c1c7d1c81336b48e12"
+  },
+  "assets/exercises/workout-guide-shrug.svg": {
+    "title": "Barbell Shrug",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/shrug/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "fca73fd43bf64714263221dce40cfba2228c079bf2c16309e8d7390f66107b3d"
+  },
+  "assets/exercises/everkinetic-0087-tension.svg": {
+    "title": "Pull Ups",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0087-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "c40e9394d606dffd09e9ac71411888a5f1943a5f1d60b75846e47ce90bc1c83e"
+  },
+  "assets/exercises/everkinetic-0087-relaxation.svg": {
+    "title": "Pull Ups",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0087-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "53b60e712cc97098b94acb721d02d1a76bd89c8048a9b2e811b7116616fcd327"
+  },
+  "assets/exercises/everkinetic-0090-tension.svg": {
+    "title": "Narrow Parallel Grip Chin-ups",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0090-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "f982d61e5e97010b6dd2eca928da266d8ef2bac2f59cb5b2e5bf1cd9af3ea231"
+  },
+  "assets/exercises/everkinetic-0090-relaxation.svg": {
+    "title": "Narrow Parallel Grip Chin-ups",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0090-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "307365d3b1982a3d6e93ee6eaa1601b88295c3994fa25d0cac0c915e034bcf63"
+  },
+  "assets/exercises/everkinetic-0093-tension.svg": {
+    "title": "Underhand Pull downs",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0093-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "35010f0d0edf73492f4ae4e144e8bbc28bfbff2798b59d23c8912f746f7a49f8"
+  },
+  "assets/exercises/everkinetic-0093-relaxation.svg": {
+    "title": "Underhand Pull downs",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0093-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "a2d0250ddce72daa836494110623ef9c2127e6fb14fda8fa51e720288d59f4ee"
+  },
+  "assets/exercises/everkinetic-0096-tension.svg": {
+    "title": "V Bar Pull Down",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0096-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "f9c8909f9de2d7ff99ab67f6a89da847b85424b84afcef454bf7f0ec07dee4f8"
+  },
+  "assets/exercises/everkinetic-0096-relaxation.svg": {
+    "title": "V Bar Pull Down",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0096-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "02c60b681644f1e9bbb34422567922941e04c6a541ff33c1507c1c3fb64853ed"
+  },
+  "assets/exercises/everkinetic-0025-tension.svg": {
+    "title": "Seated Cable Rows",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0025-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "9372cc13a76f03804ec084b677b17874ba2c519016c9c910d3dac4ecf289d180"
+  },
+  "assets/exercises/everkinetic-0025-relaxation.svg": {
+    "title": "Seated Cable Rows",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0025-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "59aa63d3ebc8e1216171a5d32c80be21539c061c2a15a1c4a1a8a6a31fc31a3e"
+  },
+  "assets/exercises/workout-guide-chest-supported-row.svg": {
+    "title": "Chest Supported Row",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/chest-supported-row/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "0c6e10b0e65a3dce1646b6f4cd091a180b922d46e4efe542997efb6eeb221818"
+  },
+  "assets/exercises/everkinetic-0026-tension.svg": {
+    "title": "Reverse Grips Bent Over Barbell Rows",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0026-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "08d093da59c51bdf8c8b87c4fe0794172af2fd896c886f1f29753b08eaed588a"
+  },
+  "assets/exercises/everkinetic-0026-relaxation.svg": {
+    "title": "Reverse Grips Bent Over Barbell Rows",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0026-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "028be438a0edf0cd16bb20f96cc0a252eb7a790c3f3f5f0ec24a4701d9351f79"
+  },
+  "assets/exercises/workout-guide-one-arm-dumbbell-row.svg": {
+    "title": "One-Arm Dumbbell Row",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/one-arm-dumbbell-row/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "c3e79e4517ef5e3437acd494d8becf9adc66c45e8eb9f05921f2f8677c5b6d08"
+  },
+  "assets/exercises/everkinetic-0029-tension.svg": {
+    "title": "T-Bar Rows",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0029-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "4091ccfae2c1956ec2646d1bf1a561b365ef9ee3e92204758a3caf4b438027c6"
+  },
+  "assets/exercises/everkinetic-0029-relaxation.svg": {
+    "title": "T-Bar Rows",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0029-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "096ae6e498e206d9762c17a973aa854d1dcee9a29e0e57ba9d7fd698df02adc2"
+  },
+  "assets/exercises/everkinetic-0086-tension.svg": {
+    "title": "Body Row",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0086-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "87165111744f29b42094a74f459223090ea8168b2f255a7e406b0987ea970662"
+  },
+  "assets/exercises/everkinetic-0086-relaxation.svg": {
+    "title": "Body Row",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0086-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "29c2c8e0f7ba0256e836a380c99e19635f3efab05007f770d53e39375e458b58"
+  },
+  "assets/exercises/everkinetic-0092-tension.svg": {
+    "title": "Straight Arm Push Down",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0092-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "a68ce78fd5b5cdd645da9a014bdf38fa5a1495e2aaf72e871cbd05df4a86c947"
+  },
+  "assets/exercises/everkinetic-0092-relaxation.svg": {
+    "title": "Straight Arm Push Down",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0092-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "4ba29537b96bb0b3f06b03591410b01384128fde2218c385793eb8b3e07068ce"
+  },
+  "assets/exercises/everkinetic-0224-tension.svg": {
+    "title": "Biceps Curl with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0224-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "4c0e654e1f6a92a37ac3a3394f3b43d89987a4c8f45710352b29f47a2af671bf"
+  },
+  "assets/exercises/everkinetic-0224-relaxation.svg": {
+    "title": "Biceps Curl with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0224-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b4e29693748e1fc9dfbaff5131e8c4b5cf5612bfdf6eb6098b4438543151ddf1"
+  },
+  "assets/exercises/everkinetic-0227-tension.svg": {
+    "title": "Biceps Hammer Curl with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0227-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3da3bbdba7bc210af77f1f75285870c80cf4b54214ed747cbf98e14c1ff20b2f"
+  },
+  "assets/exercises/everkinetic-0227-relaxation.svg": {
+    "title": "Biceps Hammer Curl with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0227-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "90097b8f401486a03acaa21f46c8d917cb2612ede1421f480ed62ce2d70d2f2e"
+  },
+  "assets/exercises/everkinetic-0236-tension.svg": {
+    "title": "Preacher Curl with Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0236-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "637d80b4f55c2d75e571161e35ced8ef315d4f0f27b33881adf9606109301a97"
+  },
+  "assets/exercises/everkinetic-0236-relaxation.svg": {
+    "title": "Preacher Curl with Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0236-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "2f1a479cb1819a911d022bc3e4423229bd0a240d425a89d65f9b6d2e7d6b04db"
+  },
+  "assets/exercises/everkinetic-0212-tension.svg": {
+    "title": "Standing Biceps Curl with Cable",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0212-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "f7492a9102c4dd9a4540589657852de56d9028dd3c939e79af94fd6570228a92"
+  },
+  "assets/exercises/everkinetic-0212-relaxation.svg": {
+    "title": "Standing Biceps Curl with Cable",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0212-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "9005e460028467c50fe740f8532869f4a6c7bc137f16b5911f50434a899289e7"
+  },
+  "assets/exercises/everkinetic-0220-tension.svg": {
+    "title": "Concentration Curls with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0220-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3b22f383bfba6338c8b881b8898466a117131b41828fe352edc7256a5810f222"
+  },
+  "assets/exercises/everkinetic-0220-relaxation.svg": {
+    "title": "Concentration Curls with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0220-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "670609b71ff80b102c7439d9e9842569c56fbc1b42a68c2e5dab905a42e56a74"
+  },
+  "assets/exercises/everkinetic-0205-tension.svg": {
+    "title": "Triceps Pushdown with Cable",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0205-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "09ea7ecc8145cef32e4cfeac1bde229ca1b7b22088d74333c5f2e2612a499000"
+  },
+  "assets/exercises/everkinetic-0205-relaxation.svg": {
+    "title": "Triceps Pushdown with Cable",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0205-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3e85474197db16ece25362c1a0289cb9a6b16bb925b4bd83eea92c1253644b02"
+  },
+  "assets/exercises/workout-guide-overhead-tricep-extension.svg": {
+    "title": "Overhead Tricep Extension",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/overhead-tricep-extension/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "f3c45e1bc1dd1dd560f5906fa520ab7894c86013991f75067205372f3f444530"
+  },
+  "assets/exercises/everkinetic-0183-tension.svg": {
+    "title": "Lying Triceps Press with Barbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0183-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "fbd40033c11fb3b6407b3fb93a002ab0395e5d224030412a3221e1dfeaf26c3a"
+  },
+  "assets/exercises/everkinetic-0183-relaxation.svg": {
+    "title": "Lying Triceps Press with Barbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0183-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "2f9f59914476e96abfcc9c42e7c27cf610983673dba61f640e36f7c195b3b0ab"
+  },
+  "assets/exercises/everkinetic-0204-tension.svg": {
+    "title": "Triceps Kickback with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0204-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b3d8a1a760deed507eb7d536cb5c741b08428604146a68669083440e3ece5c8a"
+  },
+  "assets/exercises/everkinetic-0204-relaxation.svg": {
+    "title": "Triceps Kickback with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0204-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "0c539a30dd4ae1a7169cb642d28bceaac79f05675003451c63d1d817f96f217d"
+  },
+  "assets/exercises/workout-guide-machine-row.svg": {
+    "title": "Machine Row",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/machine-row/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b27193bfb5a559c2768f1a5241862f1e5be731d1c1c20cce0027cd5ba824940b"
+  },
+  "assets/exercises/workout-guide-machine-shoulder-press.svg": {
+    "title": "Machine Shoulder Press",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/machine-shoulder-press/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "a4fe559b8a9981654beb23f9bd9a2e56c18911e08ecf7f8812af4a6835db8122"
+  },
+  "assets/exercises/workout-guide-landmine-press.svg": {
+    "title": "Landmine Press",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/landmine-press/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "edcf2bc278a23c21ca420befd64576ab21ddc32c14f0fdb990852d8fcbab27a6"
+  },
+  "assets/exercises/workout-guide-reverse-pec-deck.svg": {
+    "title": "Reverse Pec Deck",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/reverse-pec-deck/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "9ca9b0a141a7291d82f2121f7e85d3df9f635ae16c8fba4ed400185ee08c1b09"
+  },
+  "assets/exercises/workout-guide-farmer-carry.svg": {
+    "title": "Farmer Carry",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/farmer-carry/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "42b2bc1dfe00741d093bcdc656b89583095dbdbf856524b5f85103d75a06f7f2"
+  },
+  "assets/exercises/workout-guide-cable-woodchop.svg": {
+    "title": "Cable Woodchop",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/cable-woodchop/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "a00a4b53101a7598ff19818def050c9ec2941a10a69142151564fecbf11a3f7e"
+  },
+  "assets/exercises/workout-guide-single-arm-cable-row.svg": {
+    "title": "Single-Arm Cable Row",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/single-arm-cable-row/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "0a4a97c59884aca81707785cbdb2a274774caca35fe90819da0d3c4591b87d58"
+  },
+  "assets/exercises/everkinetic-0122-tension.svg": {
+    "title": "Barbell Squat",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0122-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "c9cc8bb151602e58c8ed48bcc4dc32750e58631db5f71834d16c5d3ae323e7d6"
+  },
+  "assets/exercises/everkinetic-0122-relaxation.svg": {
+    "title": "Barbell Squat",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0122-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "aed2c09c6d74081bb4c3d37b971311bf8dd19d41cdddc9814daf2f0664bbe761"
+  },
+  "assets/exercises/everkinetic-0138-tension.svg": {
+    "title": "Front Squat with Barbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0138-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "7d2b67d10369ba80374f936895eab6fd8fc62683697a4843084ec0b200b447ac"
+  },
+  "assets/exercises/everkinetic-0138-relaxation.svg": {
+    "title": "Front Squat with Barbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0138-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "1076ecaa26319c88c765757fb9b2c4bb6c6e2fed8a278fe9be62de215b52c008"
+  },
+  "assets/exercises/workout-guide-goblet-squat.svg": {
+    "title": "Goblet Squat",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/goblet-squat/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "53eae41770955fc3b756ed6e97807f2ff150e07628e07ce5cb064fbe3e275317"
+  },
+  "assets/exercises/everkinetic-0127-tension.svg": {
+    "title": "Leg Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0127-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3d6e45a557ed0b7d3e1a1a1c395647261e6ead1ced29848cf6a381de34992aec"
+  },
+  "assets/exercises/everkinetic-0127-relaxation.svg": {
+    "title": "Leg Press",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0127-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3bf6192b1f93603fd62305c14d6c3371db2b6758de7fe0ca4f53df229cf2e204"
+  },
+  "assets/exercises/workout-guide-bulgarian-split-squat.svg": {
+    "title": "Bulgarian Split Squat",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/bulgarian-split-squat/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "262893d695e2bf9829a7e9f8596032e42c85f3028a3eefa9593391d5d003aae6"
+  },
+  "assets/exercises/everkinetic-0121-tension.svg": {
+    "title": "Walking Lunges",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0121-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "74c0700d2e7ecfef1801c26712eb8b82eee9fc04238d222bca9a6a5bfc14fe7c"
+  },
+  "assets/exercises/everkinetic-0121-relaxation.svg": {
+    "title": "Walking Lunges",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0121-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "abdb2bd1826d84569f53e13bdd8f671e2ba498693129b71fdf561774cee45599"
+  },
+  "assets/exercises/everkinetic-0129-tension.svg": {
+    "title": "Rear Lunges with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0129-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "62679a1e0aed7b51e94307d6870b965aaf2b3b17ac8168666c8411a273cc39b8"
+  },
+  "assets/exercises/everkinetic-0129-relaxation.svg": {
+    "title": "Rear Lunges with Dumbbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0129-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "6343ca96178a31828bf3c57ecb5be58acdbd010a709b89010313dd218b7f0589"
+  },
+  "assets/exercises/everkinetic-0137-tension.svg": {
+    "title": "Step Ups with Dumbbells",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0137-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "85034a90e5c1eb985de86dab409d4dc7dfc5d305cb645130e93339a9c2f5c7c8"
+  },
+  "assets/exercises/everkinetic-0137-relaxation.svg": {
+    "title": "Step Ups with Dumbbells",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0137-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "d7413f67f48ff8c2a7495f58f63e438213441135464a5abcba9181a5cab7b267"
+  },
+  "assets/exercises/everkinetic-0118-tension.svg": {
+    "title": "Romanian Dead Lift",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0118-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "f4277e632db2a9bca66f838275e3bfddf3e635a4b7a90491b5e78f1b9dd8007d"
+  },
+  "assets/exercises/everkinetic-0118-relaxation.svg": {
+    "title": "Romanian Dead Lift",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0118-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "2f5e6205c205180f9fb9387306cccf045b141d1658a6e1c8f530b05989feb37e"
+  },
+  "assets/exercises/everkinetic-0099-tension.svg": {
+    "title": "Barbell Dead Lifts",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0099-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "91a25582238e44975bf962e3c098ff24222d5256ccadfe8717a5a055b6a305c6"
+  },
+  "assets/exercises/everkinetic-0099-relaxation.svg": {
+    "title": "Barbell Dead Lifts",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0099-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "48051ec52452c73ae1b69e1385b0c433c71cee52d0b9439de8c8c84f6fcfe247"
+  },
+  "assets/exercises/workout-guide-sumo-deadlift.svg": {
+    "title": "Sumo Deadlift",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/sumo-deadlift/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b67c38e9a663be66002ec3a8b050cd96f1869712d54b4a979044e4e5696687a2"
+  },
+  "assets/exercises/workout-guide-hip-thrust.svg": {
+    "title": "Hip Thrust",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/hip-thrust/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3238abb45c672af99236b0c6469e5d013851d4ff86ba9f3db32db3ed643901aa"
+  },
+  "assets/exercises/everkinetic-0109-tension.svg": {
+    "title": "Bridging",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0109-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "2605088de96f0a1aa1887f5398cc51147da03af6db7991a66e8ee19d04779921"
+  },
+  "assets/exercises/everkinetic-0109-relaxation.svg": {
+    "title": "Bridging",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0109-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "023962d97392dce638cc97b1d567dbee445fdf2b1d47de7bfd9efe9e412acf94"
+  },
+  "assets/exercises/everkinetic-0142-tension.svg": {
+    "title": "Leg Extensions",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0142-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "f4fa4116304e1e4834e8a5776eae3b47cec49f77a98237794da50c58b4d6a73e"
+  },
+  "assets/exercises/everkinetic-0142-relaxation.svg": {
+    "title": "Leg Extensions",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0142-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "e7eb12e429e1d9725403a011435c104e45ce48f665482dc6961bf411a3d8d650"
+  },
+  "assets/exercises/everkinetic-0117-tension.svg": {
+    "title": "Lying Leg Curl Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0117-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "5198645b6d684f40ddf47c70856e5f0f38d6a95aa6264867c981a43cdf758d28"
+  },
+  "assets/exercises/everkinetic-0117-relaxation.svg": {
+    "title": "Lying Leg Curl Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0117-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "ea976fd64b0f1bb6f927602f3b5864dd3352d17376e7b2b7c0d3f17952a053d3"
+  },
+  "assets/exercises/everkinetic-0119-tension.svg": {
+    "title": "Seated Leg Curl",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0119-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "ba7fe2f9030177c7803d80da7d20416876c3ac51c6a80472288ab576f0c0c9fa"
+  },
+  "assets/exercises/everkinetic-0119-relaxation.svg": {
+    "title": "Seated Leg Curl",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0119-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "38530f827408358251ed0eb0909c07f7206e3bd44375637aaada5096c3df3f41"
+  },
+  "assets/exercises/everkinetic-0282-tension.svg": {
+    "title": "Standing Calf Raises using Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0282-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "1e1ecc3384fbadbcf95b2b8c578baebb85797dc2ee6c5bc401ecc57cd641e843"
+  },
+  "assets/exercises/everkinetic-0282-relaxation.svg": {
+    "title": "Standing Calf Raises using Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0282-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "6cf3ad4d645bc3f831a38a07d6fefe10dbe6d10e5fc980d1788e2f6fc83a4423"
+  },
+  "assets/exercises/everkinetic-0279-tension.svg": {
+    "title": "Seated Calf Raise using Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0279-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "5824fe0299a467339108f1ffd2d8d06e1af8dd2e6af764427b40aac485694c21"
+  },
+  "assets/exercises/everkinetic-0279-relaxation.svg": {
+    "title": "Seated Calf Raise using Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0279-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "a27ed07e990b75eed9f3dec674c84522b2737ffa66a67de46fb95a1217b2a8af"
+  },
+  "assets/exercises/everkinetic-0101-tension.svg": {
+    "title": "Barbell Good Mornings",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0101-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "77b3703517e2b6950808d57a519e0871e18f6adefc7b86388433925bb77f18e3"
+  },
+  "assets/exercises/everkinetic-0101-relaxation.svg": {
+    "title": "Barbell Good Mornings",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0101-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "4826a9a5c813a86bf5dd354415d4c9af7b366b776536d5080795baa48b689795"
+  },
+  "assets/exercises/everkinetic-0123-tension.svg": {
+    "title": "Hack Squat Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0123-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "9859f461bf395477bab6a382d0367cf36176371abbe9f064e003ec187c052e66"
+  },
+  "assets/exercises/everkinetic-0123-relaxation.svg": {
+    "title": "Hack Squat Machine",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0123-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "75b4586afbe2da7eff8bc11ebf5e1b026c3a618d63529c99e9dbca99bec03b26"
+  },
+  "assets/exercises/workout-guide-trap-bar-deadlift.svg": {
+    "title": "Trap Bar Deadlift",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/trap-bar-deadlift/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "94c29b7cdff098793c65b44260b1fb73b2d7058dc3da2b8e882d7bc0f218a6f1"
+  },
+  "assets/exercises/workout-guide-single-leg-romanian-deadlift.svg": {
+    "title": "Single-Leg Romanian Deadlift",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/single-leg-romanian-deadlift/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "a017fc94ead2f103411f21aa29f635cdf82ee60d1c9a8ef43195b25ee3c63a55"
+  },
+  "assets/exercises/workout-guide-curtsy-lunge.svg": {
+    "title": "Curtsy Lunge",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/curtsy-lunge/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "37ee5c4f20b759e2f20e82e62e0406e671375aa94a9eb9ab33faed59e35591b0"
+  },
+  "assets/exercises/workout-guide-hip-abduction-machine.svg": {
+    "title": "Hip Abduction Machine",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/hip-abduction-machine/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "16aa446ff315474081732591ac22d7753ba0f68cefa424c79bb4675767495e74"
+  },
+  "assets/exercises/workout-guide-hip-adduction-machine.svg": {
+    "title": "Hip Adduction Machine",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/hip-adduction-machine/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "85f5d0ff433969c3c1de3fc66fd43b1dc06920b138dd25db648b638e6a900a56"
+  },
+  "assets/exercises/everkinetic-0112-tension.svg": {
+    "title": "One Legged Cable Kickback",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0112-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "c2f42a9c0b34d1e17d3ba8a1acedf9fafa51ce9627f24d2b52f4f11877d3af4e"
+  },
+  "assets/exercises/everkinetic-0112-relaxation.svg": {
+    "title": "One Legged Cable Kickback",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0112-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "0bb69774305ea95fafc5913c0194ffdf6b8603d5b00c164bbea3cfc3fbd05944"
+  },
+  "assets/exercises/workout-guide-pistol-squat.svg": {
+    "title": "Pistol Squat",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/pistol-squat/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "1ced2a799fd1508546d786ceb4523cd7a131c2dc924a8cd9c066009202937604"
+  },
+  "assets/exercises/workout-guide-wall-sit.svg": {
+    "title": "Wall Sit",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/wall-sit/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "14f324b29101982411163933d5661369fbdb4cd98845076c5c8ee237d5e18e79"
+  },
+  "assets/exercises/workout-guide-kettlebell-swing.svg": {
+    "title": "Kettlebell Swing",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/kettlebell-swing/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "124c686b9c38e28f819228304a4b479794faec023eedff84db309cb978e29f27"
+  },
+  "assets/exercises/workout-guide-nordic-hamstring-curl.svg": {
+    "title": "Nordic Hamstring Curl",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/nordic-hamstring-curl/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "ffb038728299b451904f71695f12aa3354672591b40c69b7b85f10e9cd57c768"
+  },
+  "assets/exercises/workout-guide-split-squat.svg": {
+    "title": "Split Squat",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/split-squat/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "028900937a731f6163f4f3d63ee6951e971e4f2898e376406f700cf2ce17df6c"
+  },
+  "assets/exercises/workout-guide-cossack-squat.svg": {
+    "title": "Cossack Squat",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/cossack-squat/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b8c12864232eae41f1ce2635081989ebe82a1756413a1717831651809a0d546b"
+  },
+  "assets/exercises/workout-guide-step-down.svg": {
+    "title": "Step-Down",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/step-down/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "81bfd7cc40358b8dd05a67ab7340dce3a41a9ae0b75d440ea39becfda90361c5"
+  },
+  "assets/exercises/workout-guide-donkey-kick.svg": {
+    "title": "Donkey Kick",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/donkey-kick/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "d0861d2baab4780f5eae36f18ab762adb522c5093feb0a196234d61df1b70fea"
+  },
+  "assets/exercises/workout-guide-fire-hydrant.svg": {
+    "title": "Fire Hydrant",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/fire-hydrant/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "c97b848bb3f36113d6d3b57466f6ee3377757fda7676865adb3c8641fc3814f4"
+  },
+  "assets/exercises/workout-guide-clamshell.svg": {
+    "title": "Clamshell",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/clamshell/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b7a2a157750492b7a0a60aef0e1a109ddf6b7f2673b0b3b9d931b390f13afa80"
+  },
+  "assets/exercises/workout-guide-banded-monster-walk.svg": {
+    "title": "Banded Monster Walk",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/banded-monster-walk/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "de3f01a6a1f404963a7816dbaaa3c4ddb9da5a2a8cabfb1b408e962110cb4dde"
+  },
+  "assets/exercises/workout-guide-plank.svg": {
+    "title": "Plank",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/plank/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "4b41292d3b5e48d6c8810cd2eabd2378cdc2901fc42e9322e4c3a4f0c17c34e3"
+  },
+  "assets/exercises/everkinetic-0113-tension.svg": {
+    "title": "Side Plank",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0113-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b8897760a9f47e9b578255936b62ae95c280fe3a2bc74640cb1f848e72989ee7"
+  },
+  "assets/exercises/everkinetic-0113-relaxation.svg": {
+    "title": "Side Plank",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0113-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "c92e1467e6f14c84de1026ab66c6c45d3f3bd798ae6c13c5db73ef6d0fd9f786"
+  },
+  "assets/exercises/workout-guide-bird-dog.svg": {
+    "title": "Bird Dog",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/bird-dog/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "9e3a0a9938578998d36b391104bf52c2e49d86f9ec168dcbe95f0d3d5ec6ec4f"
+  },
+  "assets/exercises/workout-guide-hollow-body-hold.svg": {
+    "title": "Hollow Body Hold",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/hollow-body-hold/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "ce7141d4778ec92f632cf2ed5317723ba4e8c2a1b028d3684b725313ba2e8f7e"
+  },
+  "assets/exercises/workout-guide-mountain-climber.svg": {
+    "title": "Mountain Climber",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/mountain-climber/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "4b7241e3de2e99e3a1422384f991a37966a53eb27a68dcd9db1d5edd2351b71e"
+  },
+  "assets/exercises/workout-guide-russian-twist.svg": {
+    "title": "Russian Twist",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/russian-twist/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "52c80f7a2c17b1f6e6fd5f68ff90bfc31696503cafc155a41fcad405bf841b34"
+  },
+  "assets/exercises/everkinetic-0284-tension.svg": {
+    "title": "Air Bike",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0284-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "5d16de3d4dcc5dc2b341a3704a12a9bb45290fc8f6e0dddeccdc2f25c7351b1b"
+  },
+  "assets/exercises/everkinetic-0284-relaxation.svg": {
+    "title": "Air Bike",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0284-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "518c7464b708661e25a9cca785c7f2950f0a568c1decf589910a864241a34dca"
+  },
+  "assets/exercises/everkinetic-0288-tension.svg": {
+    "title": "Seated Ab Crunch with Cable",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0288-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "58b9110531c8451c473785cf13b5654a002efba7097b95c03fe182fb2c06507d"
+  },
+  "assets/exercises/everkinetic-0288-relaxation.svg": {
+    "title": "Seated Ab Crunch with Cable",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0288-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "f833ab937ef9a1a59e9c59b9a1628960c354b11ccf22023af3a8fd0080793322"
+  },
+  "assets/exercises/workout-guide-hanging-leg-raise.svg": {
+    "title": "Hanging Leg Raise",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/hanging-leg-raise/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "c799777e3eb05435118a5f6959be30d7c7126a2807e9445adb3674b061575a4c"
+  },
+  "assets/exercises/everkinetic-0285-tension.svg": {
+    "title": "Ab Rollout with Barbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0285-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "0a56790bed946c0d0a4bae6a191f48620be488319141fed799fbbe8f5f7b69c2"
+  },
+  "assets/exercises/everkinetic-0285-relaxation.svg": {
+    "title": "Ab Rollout with Barbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0285-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "95e1935ad9f020ceaede5e76433da2a707a1c9a398ff2c0c34659878e59feb43"
+  },
+  "assets/exercises/everkinetic-0287-tension.svg": {
+    "title": "Bent Knee Hip Raise",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0287-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "93d457f7e9ae6bf586ee43e89db6fc7cecc13227467840299e8b85c99c98971a"
+  },
+  "assets/exercises/everkinetic-0287-relaxation.svg": {
+    "title": "Bent Knee Hip Raise",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0287-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "dae357b5793803ba1126018e2b2639d9c3b66b1cdfcdf991e8e600b537c40eae"
+  },
+  "assets/exercises/workout-guide-v-up.svg": {
+    "title": "V-Up",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/v-up/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "49187c769be340a5705b73aae69ff7d6278ff148ad262d85462374480af1cb42"
+  },
+  "assets/exercises/workout-guide-flutter-kick.svg": {
+    "title": "Flutter Kick",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/flutter-kick/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "9487b362d9164a91474b99c2af66d1b514049bdb534357cc742c87ec90d67a59"
+  },
+  "assets/exercises/workout-guide-superman.svg": {
+    "title": "Superman",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/superman/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "c318ce8202e7da15e06f21c8237aedc67f3b6b1900a3937341b46a4ac8fee461"
+  },
+  "assets/exercises/everkinetic-0103-tension.svg": {
+    "title": "Hyperextensions",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0103-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "7466a352048b3b51f41061542f5b4c374d101cb07ee5c4a0c179ab712ccd553d"
+  },
+  "assets/exercises/everkinetic-0103-relaxation.svg": {
+    "title": "Hyperextensions",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0103-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "92a0389b08df7489b6c5d7c74d083e7d8f7ae28b2699d1d01ff7a5c0229f44f8"
+  },
+  "assets/exercises/workout-guide-copenhagen-plank.svg": {
+    "title": "Copenhagen Plank",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/copenhagen-plank/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "e3a1a71f2b5c416c4d03efb59a3fb32a5f219b179c5e0e46c94bde43028f461d"
+  },
+  "assets/exercises/workout-guide-treadmill-incline-walk.svg": {
+    "title": "Treadmill Incline Walk",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/treadmill-incline-walk/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "2a6f9a57ee1215f966c9e22b31373f7f4714b44bde3911ae9e2ca3cc683a3712"
+  },
+  "assets/exercises/workout-guide-rowing.svg": {
+    "title": "Rowing",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/rowing/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "192e2b3be64a916e5448c19c737211e9371f337961a41fbe67ce1e25dc22e5d0"
+  },
+  "assets/exercises/workout-guide-elliptical.svg": {
+    "title": "Elliptical",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/elliptical/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "db47758983fe52274df0ef580e19712e693bcb80a434a79ec4dcf272367439b6"
+  },
+  "assets/exercises/workout-guide-stair-climber.svg": {
+    "title": "Stair Climber",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/stair-climber/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "b4258f3bd05eac95ff2bb008990ac1317355a9898bc0bc3b5b434979b45f6945"
+  },
+  "assets/exercises/workout-guide-jump-rope.svg": {
+    "title": "Jump Rope",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/jump-rope/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "2bae3967b466934637db7b07812e20703e0d0a6afa03232cf5f47f16c6c409f6"
+  },
+  "assets/exercises/workout-guide-assault-bike.svg": {
+    "title": "Assault Bike",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/assault-bike/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "fdc09bb67e39c04d795002caaf1c87c052b03a182c5835e9547c8b74c7c39880"
+  },
+  "assets/exercises/workout-guide-skierg.svg": {
+    "title": "SkiErg",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/skierg/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3fd791bc56f7bc9acb23926401d12d279964bb545f25ec167a4c38a60ef486cd"
+  },
+  "assets/exercises/workout-guide-battle-ropes.svg": {
+    "title": "Battle Ropes",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/battle-ropes/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "fd24d94e921b8ce60cde60f05767115a1b863873a5b3a9273d6518e81e4587ca"
+  },
+  "assets/exercises/workout-guide-jumping-jack.svg": {
+    "title": "Jumping Jack",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/jumping-jack/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "95fe7629708f93ae2181142702f30edb38d116c1cd32d7ce9dac714db9f03933"
+  },
+  "assets/exercises/workout-guide-burpee.svg": {
+    "title": "Burpee",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/burpee/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "7b074f51534783206f7249b4ef8d5a1f0c4a22bbb3768424f8bcc25300d50a2a"
+  },
+  "assets/exercises/everkinetic-0211-tension.svg": {
+    "title": "Biceps Curls with Barbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0211-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "190067a8ca3ec3966511f47dae29cd3c0d1fff27df1ab1f0e9edf1d4008db95b"
+  },
+  "assets/exercises/everkinetic-0211-relaxation.svg": {
+    "title": "Biceps Curls with Barbell",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0211-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "3586aa28ac32088ac4e8dd32cb57c87d0714b43e769c81400cb6858b7d0e3c1d"
+  },
+  "assets/exercises/everkinetic-0295-tension.svg": {
+    "title": "Stability Ball Abdominal Crunch",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0295-tension.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "e3841ab51a1c2802f0bd25985321388d51a43ef8ab7b720c4c9f2a448f6a65d7"
+  },
+  "assets/exercises/everkinetic-0295-relaxation.svg": {
+    "title": "Stability Ball Abdominal Crunch",
+    "author": "Everkinetic / Greg Priday",
+    "source": "https://raw.githubusercontent.com/everkinetic/data/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/svg/0295-relaxation.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "aa467963d4ea3463dde042b946ed009fe57b687261e90da6d3aa4c971d1d14c6"
+  },
+  "assets/exercises/workout-guide-walking.svg": {
+    "title": "Treadmill walking",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/walking/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "6b1048b0cb3c5b0850e6a0f6d2d6a01172e5afa602d1c6253374c65b280f1760"
+  },
+  "assets/exercises/workout-guide-running.svg": {
+    "title": "Treadmill running",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/running/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "8e353cca27ace406ef624cbac20ce77163c14eb503b265a5effc9e5edef09ba5"
+  },
+  "assets/exercises/workout-guide-cycling.svg": {
+    "title": "Stationary cycling",
+    "author": "Bryl Lim",
+    "source": "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/cycling/frame-1.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fill colors standardized to charcoal (#303540) and white (#ffffff); original poses, paths and framing unchanged.",
+    "sha256": "72aa033594bb7f1b9fa1ae805bcec1ea037faca825524979b57a6e00e744e5ec"
+  },
+  "assets/exercises/ai-line-box-jump.webp": {
+    "title": "Box jump",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "27c4251e8bf5adc2db3cb1f970641149b67581a6d706232940849706425690c1",
+    "sourceCrop": [
+      0,
+      0,
+      656,
+      552
+    ],
+    "dimensions": [
+      578,
+      517
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "8609826d93bd16932f5b5d4b947c864d90c74bff814ee0e7e63b914d4cde9fa2"
+  },
+  "assets/exercises/ai-line-broad-jump.webp": {
+    "title": "Standing broad jump",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "27c4251e8bf5adc2db3cb1f970641149b67581a6d706232940849706425690c1",
+    "sourceCrop": [
+      656,
+      0,
+      1312,
+      552
+    ],
+    "dimensions": [
+      629,
+      517
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "32d965ba3f3b160a7e4163832bebbe0a7f8dd4a3b2827057d122e7e05aaba0db"
+  },
+  "assets/exercises/ai-line-glute-ham-raise.webp": {
+    "title": "Glute-ham raise",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "44e93aaa11603819575a686dc724fc28af7c2fbf07a855be378ef0ceb19abc11",
+    "sourceCrop": [
+      0,
+      0,
+      656,
+      552
+    ],
+    "dimensions": [
+      590,
+      528
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "55bf78179cce663a246dfb7b69280e95aee4b96caa1f34633d955d6fa4c688c2"
+  },
+  "assets/exercises/ai-line-single-leg-press.webp": {
+    "title": "Single-leg press: reference positions",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "44e93aaa11603819575a686dc724fc28af7c2fbf07a855be378ef0ceb19abc11",
+    "sourceCrop": [
+      656,
+      0,
+      1312,
+      552
+    ],
+    "dimensions": [
+      672,
+      530
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "9e9127e9c0a385aa9a933086262d4bfbd6cae6ed3c0892cb6ee48c4631349e3b"
+  },
+  "assets/exercises/ai-line-reverse-hyperextension.webp": {
+    "title": "Reverse hyperextension (bench variation)",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "44e93aaa11603819575a686dc724fc28af7c2fbf07a855be378ef0ceb19abc11",
+    "sourceCrop": [
+      0,
+      576,
+      640,
+      1115
+    ],
+    "dimensions": [
+      638,
+      501
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "e5b63cfb27c2e1d5d02aa75fb857945c9bc458a89d05b1b023428b6f46d2d6c7"
+  },
+  "assets/exercises/ai-line-swiss-ball-hamstring-curl.webp": {
+    "title": "Swiss-ball hamstring curl",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "44e93aaa11603819575a686dc724fc28af7c2fbf07a855be378ef0ceb19abc11",
+    "sourceCrop": [
+      656,
+      576,
+      1312,
+      1115
+    ],
+    "dimensions": [
+      690,
+      503
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "c2abe73234e541752dd8751b3403dffd6ccb1902c4099437d9a3c0de3eaa3387"
+  },
+  "assets/exercises/ai-line-sled-push.webp": {
+    "title": "Sled push",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "b5ca2cbd36d614ac62b34053eb380d7167ba409c9bc4fbe842e4ae8f24209650",
+    "sourceCrop": [
+      0,
+      0,
+      656,
+      552
+    ],
+    "dimensions": [
+      672,
+      483
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "9aaef10c379ad35aa02d71f07c529f0c40cb6c370a4ab98969b4a72c354bf39a"
+  },
+  "assets/exercises/ai-line-sled-pull.webp": {
+    "title": "Forward harness sled pull",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "b5ca2cbd36d614ac62b34053eb380d7167ba409c9bc4fbe842e4ae8f24209650",
+    "sourceCrop": [
+      656,
+      0,
+      1312,
+      552
+    ],
+    "dimensions": [
+      672,
+      484
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "7e58849d7913ce17f3b733c5f6a4b73656c1ad656d998e2513c8eeee097d8a8a"
+  },
+  "assets/exercises/ai-line-turkish-get-up.webp": {
+    "title": "Turkish get-up: supported seated transition only",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "b5ca2cbd36d614ac62b34053eb380d7167ba409c9bc4fbe842e4ae8f24209650",
+    "sourceCrop": [
+      0,
+      576,
+      656,
+      1115
+    ],
+    "dimensions": [
+      654,
+      519
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "cc74cb067668e27a0a79b4fb1c4b5591d92ab63b9db227a24231e4b531328d51"
+  },
+  "assets/exercises/ai-line-sit-up.webp": {
+    "title": "Sit-up: lowering and partial-rise reference positions",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "b5ca2cbd36d614ac62b34053eb380d7167ba409c9bc4fbe842e4ae8f24209650",
+    "sourceCrop": [
+      656,
+      576,
+      1312,
+      1115
+    ],
+    "dimensions": [
+      677,
+      519
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "960ca1c43dda65d20b0505c182159aaa076abc24019eee3ffeb0261815eaf266"
+  },
+  "assets/exercises/ai-line-cycling.webp": {
+    "title": "Outdoor cycling",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "afb33244634e969a66f891e14aea8820e341dc8714475e69bd78f8a7430a2526",
+    "sourceCrop": [
+      0,
+      0,
+      627,
+      577
+    ],
+    "dimensions": [
+      545,
+      544
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "d18bd71ebfbcf9056a25bc62a4ba3c358154675fa835defff00795d4ec87bb69"
+  },
+  "assets/exercises/ai-line-outdoor-run.webp": {
+    "title": "Outdoor Run",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "afb33244634e969a66f891e14aea8820e341dc8714475e69bd78f8a7430a2526",
+    "sourceCrop": [
+      627,
+      0,
+      1254,
+      577
+    ],
+    "dimensions": [
+      462,
+      546
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "3c2dc2fad16dd69a20708ea1df0557ed338a8ca6428570fc9baf7d7f41c78189"
+  },
+  "assets/exercises/ai-line-outdoor-walk.webp": {
+    "title": "Outdoor Walk",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "afb33244634e969a66f891e14aea8820e341dc8714475e69bd78f8a7430a2526",
+    "sourceCrop": [
+      0,
+      602,
+      627,
+      1166
+    ],
+    "dimensions": [
+      490,
+      562
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "8a69b08ff70c08e99055bbd47c35a2599877f4ef0beffaa4853b751794d59e70"
+  },
+  "assets/exercises/ai-line-power-walk.webp": {
+    "title": "Power Walk",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "afb33244634e969a66f891e14aea8820e341dc8714475e69bd78f8a7430a2526",
+    "sourceCrop": [
+      627,
+      602,
+      1254,
+      1166
+    ],
+    "dimensions": [
+      468,
+      563
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "5372b17c7fb2e156942b53af3ffab8d0138a19bddb0870f887f7a730df6b4dca"
+  },
+  "assets/exercises/ai-line-swimming.webp": {
+    "title": "Freestyle swimming example",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "6347fcf448a18c58133313e052b76cc6b6bed48c0b6602239597d1ecb542677a",
+    "sourceCrop": [
+      0,
+      0,
+      627,
+      577
+    ],
+    "dimensions": [
+      637,
+      402
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "c6e83af9e0da6f9d63822054832ca154206a1d9c8d05d1f3f86d16fd039a534d"
+  },
+  "assets/exercises/ai-line-hiking.webp": {
+    "title": "Hiking",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "6347fcf448a18c58133313e052b76cc6b6bed48c0b6602239597d1ecb542677a",
+    "sourceCrop": [
+      627,
+      0,
+      1254,
+      577
+    ],
+    "dimensions": [
+      570,
+      530
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "d885c99dcb7fe628b7c1eed51d686dc977ea13da0677f17eb9847ffb004f7c05"
+  },
+  "assets/exercises/ai-line-ruck-march.webp": {
+    "title": "Ruck March",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "6347fcf448a18c58133313e052b76cc6b6bed48c0b6602239597d1ecb542677a",
+    "sourceCrop": [
+      0,
+      602,
+      627,
+      1166
+    ],
+    "dimensions": [
+      525,
+      535
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "bd433469b89ab22f2399f452f113502f8063d012af862dbd55745162e8f79c71"
+  },
+  "assets/exercises/ai-line-shadow-boxing.webp": {
+    "title": "Shadow-boxing jab",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "6347fcf448a18c58133313e052b76cc6b6bed48c0b6602239597d1ecb542677a",
+    "sourceCrop": [
+      627,
+      602,
+      1254,
+      1166
+    ],
+    "dimensions": [
+      490,
+      544
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "a4d289dc21137b1419806de6d68fdf19f16d5957bd8e3829a59d45e0f2c2bc86"
+  },
+  "assets/exercises/ai-line-heavy-bag-work.webp": {
+    "title": "Heavy Bag Work",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "931cc0287a5f9244d1c7c5481542f27ab1a7d7775d10ac2b89a7b16b7922ca2f",
+    "sourceCrop": [
+      0,
+      0,
+      656,
+      552
+    ],
+    "dimensions": [
+      542,
+      540
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "737bf80a3e8cb5a363f860b24d9362d69ce82e51a79a985ac7cb8fce3fbddca1"
+  },
+  "assets/exercises/ai-line-dance-cardio.webp": {
+    "title": "Dance cardio: example dance step",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "931cc0287a5f9244d1c7c5481542f27ab1a7d7775d10ac2b89a7b16b7922ca2f",
+    "sourceCrop": [
+      656,
+      0,
+      1312,
+      552
+    ],
+    "dimensions": [
+      599,
+      541
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "bc5d0104aeb6ca47da418851671762e9aee366e109b706cd43d30104ee0f5ebe"
+  },
+  "assets/exercises/ai-line-zumba.webp": {
+    "title": "Zumba: example dance-fitness step",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "931cc0287a5f9244d1c7c5481542f27ab1a7d7775d10ac2b89a7b16b7922ca2f",
+    "sourceCrop": [
+      0,
+      576,
+      656,
+      1115
+    ],
+    "dimensions": [
+      596,
+      536
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "25db7ee9d1eb77d3cb38bdcadd30162a48eeae467b16c57add6594e430d2666a"
+  },
+  "assets/exercises/ai-line-aerobics-class.webp": {
+    "title": "Aerobics class: example low-impact step",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "931cc0287a5f9244d1c7c5481542f27ab1a7d7775d10ac2b89a7b16b7922ca2f",
+    "sourceCrop": [
+      656,
+      576,
+      1312,
+      1115
+    ],
+    "dimensions": [
+      661,
+      538
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "99d37a63fe6da56a98f24366a7691a4fc03ca103e412b21d0df50f82caea169e"
+  },
+  "assets/exercises/ai-line-circuit-training.webp": {
+    "title": "Circuit training: example stations, not a full routine",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "1092fd49a17ebf2e2a03b3e6559fc0ebb4cc4d769a6850b27612125a44cc01f3",
+    "sourceCrop": [
+      0,
+      0,
+      656,
+      552
+    ],
+    "dimensions": [
+      643,
+      474
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "def19aa4eb8fec88251a18c54692de32e4b792f00161deb45f04ca7b7608255f"
+  },
+  "assets/exercises/ai-line-hiit-intervals.webp": {
+    "title": "HIIT: example movements; intensity and intervals vary",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "1092fd49a17ebf2e2a03b3e6559fc0ebb4cc4d769a6850b27612125a44cc01f3",
+    "sourceCrop": [
+      656,
+      0,
+      1312,
+      552
+    ],
+    "dimensions": [
+      626,
+      484
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "9ece385ec2c837f1e73d0a4250f3a461e29d578724b8fce25073b246a6084a1d"
+  },
+  "assets/exercises/ai-line-stir-the-pot.webp": {
+    "title": "Stir the pot: forearm-plank reference positions",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "1092fd49a17ebf2e2a03b3e6559fc0ebb4cc4d769a6850b27612125a44cc01f3",
+    "sourceCrop": [
+      0,
+      576,
+      656,
+      1115
+    ],
+    "dimensions": [
+      646,
+      475
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "df874724b4a71df5cb08c4a509d283d4a81d21ab89d2143f0505bbe08ba2f408"
+  },
+  "assets/exercises/ai-line-toe-touch.webp": {
+    "title": "Supine toe-touch abdominal crunch",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "1092fd49a17ebf2e2a03b3e6559fc0ebb4cc4d769a6850b27612125a44cc01f3",
+    "sourceCrop": [
+      656,
+      576,
+      1312,
+      1115
+    ],
+    "dimensions": [
+      622,
+      500
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "c24684c1de1d563502b03fe671f1244151dd1605cde2aa1c9a0ba78ecf3f714e"
+  },
+  "assets/exercises/ai-line-suitcase-carry.webp": {
+    "title": "Single-arm dumbbell suitcase carry",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "443a3042ba1bff100a38c3916e0a1cc00e2d26227976aa6671a9a6821a8594a7",
+    "sourceCrop": [
+      0,
+      0,
+      768,
+      922
+    ],
+    "dimensions": [
+      537,
+      846
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "ea95b7b5f70bf166569708bfa717e8338a22c2d1b661c83b0f57d967198a3f56"
+  },
+  "assets/exercises/ai-line-kneeling-lat-prayer.webp": {
+    "title": "Kneeling lat prayer: bench-supported stretch",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "669afe39d5751831efb3c2c4f54c16ef2c090d96ad3ab0777edfb73dbec03b10",
+    "sourceCrop": [
+      0,
+      0,
+      1733,
+      907
+    ],
+    "dimensions": [
+      1200,
+      507
+    ],
+    "changes": "Cropped from an AI-generated draft; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "56d757b4609e28948b061cdaacd3e77412bb749e266801fe7a576dc57aab52e3"
+  },
+  "assets/exercises/ai-line-dead-bug.webp": {
+    "title": "Dead bug: tabletop and opposite-limb extension references",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "d9fa00b2d752d57ff18991db66a0981f9791727b0c0051374b591e662151ac3d",
+    "sourceCrop": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "dimensions": [
+      1200,
+      540
+    ],
+    "changes": "AI-generated illustration; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded, resized to at most 1200px; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "f11f4110ddb7d8e53c953cadb57c038a94c90bc721b36a20de7e664f02239a66"
+  },
+  "assets/exercises/ai-line-pallof-press.webp": {
+    "title": "Pallof press: standing resistance-band variation",
+    "author": "AI-generated for Transformation Tracker",
+    "source": null,
+    "license": "AI-generated artwork (rights not assessed)",
+    "licenseUrl": null,
+    "aiGenerated": true,
+    "generatedForApp": true,
+    "generationSheetSha256": "12caf541dde0a142a67b76e347e2bd8315890e6f6ee67931ccdf7778e7001173",
+    "sourceCrop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "dimensions": [
+      1200,
+      788
+    ],
+    "changes": "AI-generated illustration; paper texture removed, antialiased charcoal (#303540) on white (#ffffff), whitespace trimmed and padded, resized to at most 1200px; lossless WebP encoding.",
+    "rightsStatement": "Created with AI image generation for this app. Rights have not been independently assessed; no CC0 or other open artwork license is asserted.",
+    "sha256": "cdb1e18d8efb7ded793850739f466d2d8cc657914af7146c245692f0313a249f"
+  }
+}
