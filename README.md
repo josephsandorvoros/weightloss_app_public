@@ -16,11 +16,33 @@ node --test tests/test_frontend.js
 docker build -t transformation-tracker .
 ```
 
+## Docker Compose and GitHub Container Registry
+
+[Compose](compose.yaml) pulls `ghcr.io/josephsandorvoros/weightloss_app_public`.
+The [workflow](.github/workflows/container.yml) tests pull requests and publishes
+Linux amd64 images from `main` after tests and a container health check. Tags
+are `latest` and the full Git commit SHA. Use a tested SHA for staging or rollback.
+If the package is private, grant the destination read access or make the
+sanitized package public in GitHub's package settings.
+
+```sh
+docker compose pull
+docker compose up -d --wait
+docker compose ps
+```
+
+The database lives on the `tracker-data` volume. No host port is published.
+Use `docker compose down` without `--volumes` to preserve data. If publishing
+fails, check the Actions test and build logs and package write permissions.
+
 ## Coolify
 
-1. Create a Dockerfile application on a private staging hostname. Use one
+1. Create a Docker Compose application from `/compose.yaml` and set `TRACKER_TAG`
+   to the published commit SHA, or select the same GHCR image and tag directly.
+   Leave domains unset until an authenticated staging route is ready. Use one
    replica, internal port `9020`, and the image's loopback health check.
-   Do not expose a host port. Mount persistent storage at `/app/data`,
+   Do not expose a host port. Compose already mounts persistent storage;
+   for a direct image deployment add a volume at `/app/data`,
    writable by UID:GID `10001:10001`. Start with an empty staging volume.
 2. **Require authentication on every route**, including scripts and `/api/`.
    The app has no sign-in and all trusted clients share one snapshot.
