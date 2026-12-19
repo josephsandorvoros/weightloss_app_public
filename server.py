@@ -869,6 +869,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.log_date_time_string(), self.client_address[0], message))
 
     def send_head(self):
+        # Static assets can include a private playlist mounted at runtime.
+        if not is_trusted_api_client(self.client_address[0]):
+            self.send_error(403, 'Access denied')
+            return None
         path = os.path.realpath(self.translate_path(self.path))
         relative = os.path.relpath(path, os.path.realpath(DIR)).replace(os.sep, '/')
         allowed = relative in STATIC_FILES or (

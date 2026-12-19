@@ -2,8 +2,8 @@ services:
   tracker:
     image: ghcr.io/josephsandorvoros/weightloss_app_public:${TRACKER_TAG:-latest}
     restart: unless-stopped
-    expose:
-      - "9020"
+    ports:
+      - "9020:9020"
     environment:
       TRACKER_TRUSTED_API_CLIENT_IPS: "${TRACKER_TRUSTED_API_CLIENT_IPS:-127.0.0.1,::1}"
     volumes:

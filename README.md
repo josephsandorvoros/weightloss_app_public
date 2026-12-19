@@ -8,7 +8,7 @@ independent checkmarks. The default starter playlist is empty.
 
 Use Python 3.12 and run `python3 server.py`, then open `http://localhost:9020`.
 No Python packages are required. The server listens on all interfaces.
-Only loopback clients can use the API by default. Keep port 9020 firewalled.
+Only loopback clients can access the app by default. Keep port 9020 firewalled.
 
 ```sh
 python3 -m unittest discover -s tests
@@ -31,7 +31,10 @@ docker compose up -d --wait
 docker compose ps
 ```
 
-The database lives on the `tracker-data` volume. No host port is published.
+The database lives on the `tracker-data` volume. Compose publishes `9020:9020`
+for an external reverse proxy. Restrict the host port to that proxy and set
+`TRACKER_TRUSTED_API_CLIENT_IPS` as below. Direct requests from other peers
+return 403, including static files and the private playlist.
 Use `docker compose down` without `--volumes` to preserve data. If publishing
 fails, check the Actions test and build logs and package write permissions.
 
@@ -41,7 +44,9 @@ fails, check the Actions test and build logs and package write permissions.
    to the published commit SHA, or select the same GHCR image and tag directly.
    Leave domains unset until an authenticated staging route is ready. Use one
    replica, internal port `9020`, and the image's loopback health check.
-   Do not expose a host port. Compose already mounts persistent storage;
+   For an external proxy, set **Ports Mappings** to `9020:9020` on direct
+   image deployments; **Ports Exposes** alone is internal to Docker.
+   Compose already publishes this port and mounts persistent storage;
    for a direct image deployment add a volume at `/app/data`,
    writable by UID:GID `10001:10001`. Start with an empty staging volume.
 2. **Require authentication on every route**, including scripts and `/api/`.

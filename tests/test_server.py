@@ -138,6 +138,12 @@ class SnapshotAndStaticTests(unittest.TestCase):
         finally:
             conn.close()
 
+    def test_published_port_rejects_direct_requests_for_private_assets(self):
+        with patch.object(server, 'TRUSTED_API_CLIENT_IPS', {'192.0.2.10'}):
+            for method in ['GET', 'HEAD']:
+                for path in ['/', '/js/util.js', '/js/playlistData.js?v=1']:
+                    self.assertEqual(self.request(method, path)[0], 403)
+
     def test_only_frontend_files_are_served_for_get_and_head(self):
         for method in ['GET', 'HEAD']:
             for path in ['/', '/index.html', '/js/util.js?v=3', '/css/style.css',
